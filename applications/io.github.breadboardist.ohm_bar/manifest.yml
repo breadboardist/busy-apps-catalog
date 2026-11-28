@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/breadboardist/ohm-bar.git
-    commit_sha: 3a13f0eb47f8ca7be0d13058a5b66d640bd07f0a
+    commit_sha: f6e0ef5e02b90a1560eecf8519c83991b0132b01
 category: utilities
 short_description: True-color resistor bands, SMD/EIA-96 codes, LED resistor math and a bench cure timer.
 description: |-
