@@ -1,0 +1,32 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/breadboardist/ohm-bar.git
+    commit_sha: 3a13f0eb47f8ca7be0d13058a5b66d640bd07f0a
+category: utilities
+short_description: True-color resistor bands, SMD/EIA-96 codes, LED resistor math and a bench cure timer.
+description: |-
+  OhmBar turns BUSY Bar into a pocket electronics bench.
+
+  The 72x16 RGB front renders axial resistors as true-color pixel art: 4-band tan bodies, 5-band blue bodies, metallic leads, a 2 px caret and a compact IEC value such as 4k7. Black bands are outlined, and gold and silver use separate checker patterns so every band stays readable under bench light.
+
+  The 160x80 back spells out the same answer: full resistance, tolerance, band names such as YEL-VIO-RED-GLD, nearest E12/E24 values, and the role of the selected band.
+
+  Four modes:
+  - Color band decoder / encoder with value-to-bands E24 stepping.
+  - SMD and EIA-96 decoder with a character cursor editor and 0402-1206 power reference.
+  - LED series-resistor solver with safe E24 rounding, actual mA, mW and 125/250 mW warnings.
+  - Bench cure timer with 5/10/15 minute presets, custom minutes, a native countdown and a synthesized completion beep.
+
+  Settings choose the default mode, 4 or 5 bands, 3.3/5/12 V supply and the sound alert. All UI text is printable ASCII; values use Ohm, kOhm and MOhm.
+changelog: First release. Adds the color-band decoder and encoder, SMD and EIA-96 decoder, LED series-resistor solver and bench cure timer, with dual-screen layouts, settings and catalog icons.
+screenshots:
+  - screenshots/front-1.png
+  - screenshots/front-2.png
+  - screenshots/front-3.png
+  - screenshots/front-4.png
+back_screenshots:
+  - screenshots/back-1.png
+  - screenshots/back-2.png
+  - screenshots/back-3.png
+  - screenshots/back-4.png
