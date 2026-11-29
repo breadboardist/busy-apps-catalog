@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/breadboardist/ohm-bar.git
-    commit_sha: 75b9784730fe1cf4518f74462005630f9d55d70f
+    commit_sha: 251f054b695dee72edc54c1a386559f8a69f593b
 category: utilities
 short_description: Resistor bands, SMD and capacitor codes, LED, divider and 555/RC math for the bench.
 description: |-
