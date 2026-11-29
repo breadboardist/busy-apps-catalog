@@ -2,30 +2,39 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/breadboardist/ohm-bar.git
-    commit_sha: 19d4f0234130b72e7fbc2d0593d27072e3d15010
+    commit_sha: 75b9784730fe1cf4518f74462005630f9d55d70f
 category: utilities
-short_description: True-color resistor bands, SMD/EIA-96 codes and LED series-resistor math for the electronics bench.
+short_description: Resistor bands, SMD and capacitor codes, LED, divider and 555/RC math for the bench.
 description: |-
   OhmBar turns BUSY Bar into a pocket electronics bench.
 
   The 72x16 RGB front renders axial resistors as true-color pixel art: 4-band tan bodies, 5-band blue bodies, metallic leads, a 2 px caret and a compact IEC value such as 4k7. Black bands are outlined, and gold and silver use separate checker patterns so every band stays readable under bench light.
 
-  The 160x80 back spells out the same answer: full resistance, tolerance, band names such as YEL-VIO-RED-GLD, nearest E12/E24 values, and the role of the selected band.
+  The 160x80 back spells out the same answer: full values, tolerances, band names such as YEL-VIO-RED-GLD, nearest E12/E24 values and the formula behind each result.
 
-  Three modes:
+  Six modes:
   - Color band decoder / encoder with value-to-bands E24 stepping.
   - SMD and EIA-96 decoder with a character cursor editor and 0402-1206 power reference.
   - LED series-resistor solver with safe E24 rounding, actual mA, mW and 125/250 mW warnings.
+  - Ceramic capacitor code decoder: 3-digit marking, tolerance letter and voltage code, in pF, nF and uF.
+  - Voltage divider with E24 resistors, current and power, and a best E24 pair for a target Vout.
+  - 555 astable and monostable timer and RC time constant, with the waveform drawn on the front.
 
-  Back opens the mode strip, the wheel picks a mode and OK enters it. Settings choose the default mode, 4 or 5 bands and a 3.3/5/12 V supply. All UI text is printable ASCII; values use Ohm, kOhm and MOhm.
-changelog: First release. Adds the color-band decoder and encoder, SMD and EIA-96 decoder and LED series-resistor solver, with dual-screen layouts, settings and catalog icons.
+  Back opens the mode strip, the wheel picks a mode and OK enters it. Settings choose the default mode, 4 or 5 bands and a 3.3/5/12 V supply. All UI text is printable ASCII.
+changelog: First release. Adds the color-band decoder and encoder, SMD and EIA-96 decoder, LED series-resistor solver, capacitor code decoder, voltage divider and 555/RC timer, with dual-screen layouts, settings and catalog icons.
 screenshots:
   - screenshots/front-1.png
   - screenshots/front-2.png
   - screenshots/front-3.png
   - screenshots/front-4.png
+  - screenshots/front-5.png
+  - screenshots/front-6.png
+  - screenshots/front-7.png
 back_screenshots:
   - screenshots/back-1.png
   - screenshots/back-2.png
   - screenshots/back-3.png
   - screenshots/back-4.png
+  - screenshots/back-5.png
+  - screenshots/back-6.png
+  - screenshots/back-7.png
