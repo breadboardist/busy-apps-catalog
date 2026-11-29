@@ -2,9 +2,9 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/breadboardist/ohm-bar.git
-    commit_sha: f6e0ef5e02b90a1560eecf8519c83991b0132b01
+    commit_sha: eea1209f1155463231fd3ba9e095c6860f71a799
 category: utilities
-short_description: True-color resistor bands, SMD/EIA-96 codes, LED resistor math and a bench cure timer.
+short_description: True-color resistor bands, SMD/EIA-96 codes and LED series-resistor math for the electronics bench.
 description: |-
   OhmBar turns BUSY Bar into a pocket electronics bench.
 
@@ -12,14 +12,13 @@ description: |-
 
   The 160x80 back spells out the same answer: full resistance, tolerance, band names such as YEL-VIO-RED-GLD, nearest E12/E24 values, and the role of the selected band.
 
-  Four modes:
+  Three modes:
   - Color band decoder / encoder with value-to-bands E24 stepping.
   - SMD and EIA-96 decoder with a character cursor editor and 0402-1206 power reference.
   - LED series-resistor solver with safe E24 rounding, actual mA, mW and 125/250 mW warnings.
-  - Bench cure timer with 5/10/15 minute presets, custom minutes, a native countdown and a synthesized completion beep.
 
-  Settings choose the default mode, 4 or 5 bands, 3.3/5/12 V supply and the sound alert. All UI text is printable ASCII; values use Ohm, kOhm and MOhm.
-changelog: First release. Adds the color-band decoder and encoder, SMD and EIA-96 decoder, LED series-resistor solver and bench cure timer, with dual-screen layouts, settings and catalog icons.
+  Back opens the mode strip, the wheel picks a mode and OK enters it. Settings choose the default mode, 4 or 5 bands and a 3.3/5/12 V supply. All UI text is printable ASCII; values use Ohm, kOhm and MOhm.
+changelog: First release. Adds the color-band decoder and encoder, SMD and EIA-96 decoder and LED series-resistor solver, with dual-screen layouts, settings and catalog icons.
 screenshots:
   - screenshots/front-1.png
   - screenshots/front-2.png
